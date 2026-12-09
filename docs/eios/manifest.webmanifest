@@ -1,0 +1,15 @@
+{
+  "name": "ЭИОС — Личный кабинет студента",
+  "short_name": "ЭИОС",
+  "description": "Электронная информационно-образовательная среда: расписание, задания, оценки, песочница кода",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0e1420",
+  "theme_color": "#2f6df6",
+  "lang": "ru",
+  "icons": [
+    { "src": "assets/logo.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
